@@ -1,8 +1,9 @@
 
+
 <a name="readme-top"></a>
 # <p align="center">AlgoExpert <font color="#3075c1">TS</font> Solutions</p>
 
-![Github Action - Deploy Badge](https://github.com/filipe1309/algoexpert-solutions/actions/workflows/tests.yaml/badge.svg?event=push)
+![Github Action - Deploy Badge](https://github.com/filipe1309/algoexpert-ts-solutions/actions/workflows/tests.yaml/badge.svg?event=push)
 ![TypeScript](https://img.shields.io/badge/Code-TypeScript-informational?style=flat-square&logo=typescript&color=3178C6)
 ![NodeJS](https://img.shields.io/badge/Code-NodeJS-informational?style=flat-square&logo=node.js&color=339933)
 ![Jest](https://img.shields.io/badge/Code-Jest-informational?style=flat-square&logo=jest&color=C21325)
